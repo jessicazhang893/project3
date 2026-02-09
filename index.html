@@ -1,44 +1,43 @@
 <!DOCTYPE html>
 <html>
     <head>
-        <title>project 3</title>
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js" integrity="sha512-bLT0Qm9VnAYZDflyKcBaQ2gg0hSYNQrJ8RilYldYQ1FxQYoCLtUjuuRuZo+fjqhx/qtq/1itJ0C2ejDxltZVFg==" crossorigin="anonymous"></script>
-        <link rel="stylesheet" href="styles.css">
+        <title>enter</title>
+
+        <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #555164;
+        }
+        .enter-button {
+            height: 25%;
+            width: 35%;
+            background: #ffffff;
+            mask: radial-gradient(#0000 71%, #000 72%) 10000% 10000%/99.5% 99.5%;
+            transition: background-color 0.3s;
+            animation: flicker 2s linear infinite;
+        }
+
+        @keyframes flicker {
+            0%, 100% { opacity: .5; }
+            50% { opacity: 0; }
+        }
+
+        .enter-button:hover {
+            background-color: rgb(255, 255, 255);
+            animation-name: none;
+            opacity: 1;
+        }
+
+    </style>
+
     </head>
     <body>
 
-        <div class="container">
-            <div class="small-container">
-                <div class="box"><textarea id="text" onclick="playAudio()" placeholder="type here"></textarea></div>
-                <div class="box"><textarea id="text" onclick="playAudio()" placeholder="type here"></textarea></div>
-                <div class="box"><textarea id="text" onclick="playAudio()" placeholder="type here"></textarea></div>
-            </div>
-            <div class="small-container">
-                <div class="box"><textarea id="text" onclick="playAudio()" placeholder="type here"></textarea></div>
-                <div class="box"><textarea id="text" onclick="playAudio()" placeholder="type here"></textarea></div>
-                <div class="box"><textarea id="text" onclick="playAudio()" placeholder="type here"></textarea></div>
-            </div>
-            <div class="small-container">
-                <div class="box"><textarea id="text" onclick="playAudio()" placeholder="type here"></textarea></div>
-                <div class="box"><textarea id="text" onclick="playAudio()" placeholder="type here"></textarea></div>
-                <div class="box"><textarea id="text" onclick="playAudio()" placeholder="type here"></textarea></div>
-            </div>
-            <div class="small-container">
-                <div class="box"><textarea id="text" onclick="playAudio()" placeholder="type here"></textarea></div>
-                <div class="box"><textarea id="text" onclick="playAudio()" placeholder="type here"></textarea></div>
-                <div class="box"><textarea id="text" onclick="playAudio()" placeholder="type here"></textarea></div>
-            </div>
-            <div class="small-container">
-                <div class="box"><textarea id="text" onclick="playAudio()" placeholder="type here"></textarea></div>
-                <div class="box"><textarea id="text" onclick="playAudio()" placeholder="type here"></textarea></div>
-                <div class="box"><textarea id="text" onclick="playAudio()" placeholder="type here"></textarea></div>
-            </div>
-        </div>
-
-        <audio id="audio" src="twinkle.mp3" type="audio/mp3"></audio>
+       <a href="home.html" class="enter-button"></a>
 
     </body>
-
-        <script src="script.js"></script>
-
 </html>

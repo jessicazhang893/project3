@@ -1,0 +1,17 @@
+* {
+    box-sizing: border-box
+}
+
+body {
+    margin-top:200px;
+    margin-left: 500px;
+    margin-right: 500px;
+    padding:0;
+    background-color: rgb(168, 167, 184);
+}
+
+h2 {
+    font-size: 50px;
+    font-style: italic;
+    text-align: center;
+}

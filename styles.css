@@ -5,22 +5,17 @@
 body {
     margin:0;
     padding:0;
+    background-image: url('gifs/stars.gif');
 }
 
-h2 {
-    color: black;
-    font-size: 60px;
-    font-family: 'Courier New', Courier, monospace;
-}
-
-.container {
+#container {
     padding:10px;
     display:flex;
     flex-direction: row;
-    background-image: url('stars.gif');
     height:100vh;
     width: 100vw;
     gap: 10px;
+    overflow: auto;
 }
 
 .small-container {
@@ -32,33 +27,137 @@ h2 {
     gap:10px;
     justify-content: center;
     align-content: center;
-    flex-grow: 1;
+    flex: 1;
   }
 
 .box {
-    background:white;
-    border-radius: 30%;
+    background: #ffffff;
+    opacity: 70%;
+    mask: radial-gradient(#0000 71%, #000 72%) 10000% 10000%/99.5% 99.5%;
     display: flex;
-    flex-direction: column;
+    flex-direction: row;
     height: 30%;
     width: 100%;
-    flex-grow: 1;
+    flex: 1;
     align-content: center;
     justify-content: center;
+    flex-wrap: wrap;
+    min-width: 0;
 }
 
-textarea {
+/*.box {
+    background:white;
+    opacity: 70%;
+    border-radius: 30%;
+    display: flex;
+    flex-direction: row;
+    height: 30%;
+    width: 100%;
+    flex: 1;
+    align-content: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    min-width: 0;
+} */
+
+.text {
     border: 0px; 
-    margin: 40px; 
-    font-size: 20px;
+    margin: 60px; 
+    font-size: 15px;
     font-style: italic;
     font-family: Georgia, 'Times New Roman', Times, serif;
-    resize: none; 
-    flex-grow: 1; 
+    flex: 1; 
     width: 70%;
     min-height: 20px;
     max-height: 450px;
+    resize: none;
     overflow: hidden;
     box-sizing: border-box;
+    field-sizing: content;
+}
 
+.tellmeastory, .tellmeastory::placeholder {
+    border: 0px; 
+    margin: 60px; 
+    font-size: 15px;
+    font-family: cursive; 
+    color: rgb(145, 76, 167);
+    font-style: italic, bold;
+    flex: 1; 
+    width: 70%;
+    min-height: 20px;
+    max-height: 450px;
+    resize: none;
+    overflow: hidden;
+    box-sizing: border-box;
+    field-sizing: content;
+}
+
+.eggtext, .eggtext::placeholder {
+    border: 0px; 
+    margin: 60px;
+    font-size: 15px;
+    font-style: bold;
+    font-family: Verdana, Geneva, Tahoma, sans-serif; 
+    color: rgb(255, 191, 0);
+    flex: 1; 
+    width: 70%;
+    min-height: 20px;
+    max-height: 450px;
+    resize: none;
+    overflow: hidden;
+    box-sizing: border-box;
+    field-sizing: content;
+}
+
+
+.givemespace {
+    overflow: hidden;
+    margin: 50px;
+    border-right: .15em solid black;
+    white-space: nowrap;
+    font-size: 15px;
+    text-align: center;
+    width: 0;
+    animation: typing 3s steps(12, end) forwards, /* Typing animation */
+             blink-caret .75s step-end infinite; /* Blinking cursor */
+   animation-delay: 10s, 10s;
+}
+
+.iwanttogohome {
+    overflow: hidden;
+    margin: 50px;
+    border-right: .15em solid black;
+    white-space: nowrap;
+    font-size: 15px;
+    text-align: center;
+    width: 0;
+    animation: typing 3s steps(12, end) forwards, /* Typing animation */
+             blink-caret .75s step-end infinite; /* Blinking cursor */
+   animation-delay: 20s, 20s;
+}
+
+.poem {
+    overflow: hidden;
+    margin: 50px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: rgb(116, 44, 67);
+    border-right: .15em solid rgb(116, 44, 67);
+    font-size: 15px;
+    text-align: center;
+    width: 0;
+    animation: typing 3s steps(12, end) forwards, /* Typing animation */
+             blink-caret .75s step-end infinite; /* Blinking cursor */
+}
+
+/* The typing effect keyframes */
+@keyframes typing {
+  from { width: 0 }
+  to { width: 100% }
+}
+
+/* The blinking cursor keyframes */
+@keyframes blink-caret {
+  from, to { border-color: transparent }
+  50% { border-color: black; }
 }
